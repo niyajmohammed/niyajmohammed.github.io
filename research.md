@@ -22,7 +22,7 @@ layout: default
 
 <p style="text-align: justify;">
 
-<b style="color: #000000;">:</b>
+<b style="color: #000000;"></b>
 
 </p>
 
