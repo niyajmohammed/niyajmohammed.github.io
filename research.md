@@ -18,7 +18,7 @@ layout: default
 
 </p>
 
-2. "Natural Calamity and Learning" (with [Sourish Mustafi](https://sourishmustafi.github.io/))
+2. ["Natural Calamity and Learning"] (with [Sourish Mustafi](https://sourishmustafi.github.io/))
 
 <p style="text-align: justify;">
 
